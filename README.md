@@ -35,7 +35,7 @@ Este repositório **não tem como objetivo apresentar código autoral**, mas sim
 ## 🚀 Deploy
 O projeto está hospedado no **Vercel** e pode ser acessado em:
 
-🔗 
+🔗: https://mlstudyhub.vercel.app/
 
 ## 🛠️ Tecnologias
 - HTML5  
